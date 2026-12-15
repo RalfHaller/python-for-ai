@@ -6,4 +6,4 @@ def format_currency(amount):
     """Format number as currency"""
     return f"${amount:,.2f}"
 
-
+# helper
